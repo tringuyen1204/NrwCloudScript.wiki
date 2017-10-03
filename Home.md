@@ -1,4 +1,8 @@
 Welcome to the NrwCloudScript wiki!
 ===
 
-```var demo = 5;```
+```javascript
+function test() {
+ console.log("look ma’, no spaces");
+}
+```
