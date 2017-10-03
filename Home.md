@@ -2,7 +2,10 @@ Welcome to the NrwCloudScript wiki!
 ===
 
 ```javascript
-function test() {
- console.log("look ma’, no spaces");
+{
+  "GenericId": {
+    "ServiceName": "BigBizSocial",
+    "UserId": "1234567890"
+  }
 }
 ```
