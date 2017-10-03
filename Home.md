@@ -1,7 +1,7 @@
 Welcome to the NrwCloudScript wiki!
 ===
 
-```json
+```C#
 {
   "GenericId": {
     "ServiceName": "BigBizSocial",
